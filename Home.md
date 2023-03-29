@@ -1,4 +1,3 @@
 Welcome to the Sage-Like wiki!
 
-
-aaa
+[Hidden Preferences](https://github.com/arielgee/Sage-Like/wiki/Hidden-Preferences)
