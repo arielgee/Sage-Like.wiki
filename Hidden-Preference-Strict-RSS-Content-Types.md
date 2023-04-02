@@ -1,5 +1,5 @@
 # Hidden Preference - Strict RSS Content Types
-### ⚠ Setting this preference to `false` can be annoying and may produce unexpected results. ⚠
+### ⚠ The result of setting this preference to `false` can be annoying and may produce unexpected results. ⚠
 
 Sage-like features include the ability to recognize web requests that retrieve RSS feeds and redirect them to a Feed Preview page for display. This recognition is achieved by examining the `content-type` response header.
 
