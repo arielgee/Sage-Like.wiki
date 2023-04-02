@@ -16,5 +16,5 @@ You can access hidden preferences from the Options page Web console.
 ## List of Hidden Preferences
 
 1. [Animated Slide Down Panel](https://github.com/arielgee/Sage-Like/wiki/Hidden-Preference-Animated-Slide-Down-Panel)
-1. [Single Block Mode in Preferences Page](https://github.com/arielgee/Sage-Like/wiki/Hidden-Preference-Single-Block-Mode-in-Preferences-Page)
-1. [Strict RSS Content Types](https://github.com/arielgee/Sage-Like/wiki/Hidden-Preference-Strict-RSS-Content-Types)
+2. [Single Block Mode in Preferences Page](https://github.com/arielgee/Sage-Like/wiki/Hidden-Preference-Single-Block-Mode-in-Preferences-Page)
+3. [Strict RSS Content Types](https://github.com/arielgee/Sage-Like/wiki/Hidden-Preference-Strict-RSS-Content-Types)
