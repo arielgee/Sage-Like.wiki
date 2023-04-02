@@ -1,4 +1,3 @@
-# Contents
 * [Home](https://github.com/arielgee/Sage-Like/wiki)
   * [Hidden Preferences](https://github.com/arielgee/Sage-Like/wiki/Hidden-Preferences)
     * [Animated Slide Down Panel](https://github.com/arielgee/Sage-Like/wiki/Hidden-Preference-Animated-Slide-Down-Panel)
